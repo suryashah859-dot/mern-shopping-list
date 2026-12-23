@@ -1,5 +1,7 @@
 # MERN Shopping List
 
+**Live Demo:** https://mern-shopping-list-client.vercel.app
+
 A beginner-friendly full-stack shopping list application built with **MongoDB, Express, React, and Node.js**. This is an independent implementation using the same general learning concept as [Brad Traversy's MERN Shopping List](https://github.com/bradtraversy/mern_shopping_list), not a copy of its source files.
 
 ## Features
@@ -23,8 +25,8 @@ A beginner-friendly full-stack shopping list application built with **MongoDB, E
 
 ## Setup
 
-1. Extract this ZIP and open the project folder in VS Code.
-2. Install root and app dependencies:
+
+1. Install root and app dependencies:
 
 ```bash
 npm install
@@ -60,14 +62,7 @@ You can also run them separately with `npm run server` and `npm run client`.
 | PATCH | `/api/items/:id` | Toggle purchased state |
 | DELETE | `/api/items/:id` | Delete an item |
 
-## Suggested portfolio improvements
-Try implementing these yourself before presenting this as a portfolio project:
-- User registration and login with JWT
-- Separate lists for different users
-- Categories, quantities, and due dates
-- Search, sorting, and filters
-- Unit and API tests
-- Deployment and a live demo
+ 
 
 ## Attribution and portfolio honesty
 This project was created as a learning starter and takes inspiration from the shopping-list concept demonstrated in [Brad Traversy's repository](https://github.com/bradtraversy/mern_shopping_list). Give credit when sharing work influenced by another project. Do not claim tutorial/reference code as entirely original; describe the features you personally implemented and understand. Review the reference repository's license and preserve any required notices if you reuse its code.
